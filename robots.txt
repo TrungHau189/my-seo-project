@@ -1,0 +1,12 @@
+    User-agent: *
+Allow: /
+
+# Mời các AI Bot vào cào dữ liệu (AIEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
